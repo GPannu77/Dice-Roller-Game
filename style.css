@@ -1,0 +1,38 @@
+#container{
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    text-align: center;
+}
+#rollCount{
+    margin: 10px;
+    font-weight: bold;
+    text-align: center;
+    cursor: pointer;
+    width: 150px;
+}
+#rollButton{
+    font-size: 1rem;
+    margin: 5px;
+    font-weight: bold;
+    border-radius: 5px;
+    margin: none;
+    background-color: hsl(160, 100%, 65%);
+    cursor: pointer;
+}
+#rollButton:hover{
+    background-color: hsl(160, 100%, 75%);
+}
+#rollButton:active{
+    background-color: hsl(160, 100%, 85%);
+}
+#imageLabel{
+    width: 100px;
+    display: inline;
+    margin: 5px;
+    position: relative;
+}
+#imageLabel img{
+    width: 125px;
+    height: auto;
+    margin: 5px;
+}

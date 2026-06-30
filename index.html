@@ -7,9 +7,17 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    
+    <div id="container">
+        <h1>Dice Roller</h1>
+        <label># of rolls:</label>
+        <input type="number" id="rollCount" min="1" value="1"><br>
+        <button id="rollButton" onclick="rolldice()">Roll Dice</button>
+        <div id="resultLabel"></div>
+        <div id="imageLabel"></div>
+    </div>
 
 
-    <link rel="script" href="script.js">
 
+    <script src="index.js"></script>
 </body>
+</html>
